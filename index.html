@@ -75,7 +75,7 @@ Weitergabe an Dritte zu Werbezwecken</strong> statt; es gibt keine Werbung im Ap
 <h2>3. Welche Daten wir verarbeiten</h2>
 <table>
   <tr><th>Daten</th><th>Zweck</th><th>Rechtsgrundlage (Art. 6 DSGVO)</th></tr>
-  <tr><td>Konto-E-Mail-Adresse (Registrierung/Login), optional Google-Login</td><td>Konto, Authentifizierung, Cloud-Sync</td><td>lit. b (Vertrag)</td></tr>
+  <tr><td>Konto-E-Mail-Adresse (Registrierung/Login)</td><td>Konto, Authentifizierung, Cloud-Sync</td><td>lit. b (Vertrag)</td></tr>
   <tr><td>Trainingsdaten (Übungen, Sätze, Reps, Gewicht, RIR, Programme, Notizen)</td><td>Kernfunktion: Logbuch &amp; Progressions-Engine, Cloud-Sync</td><td>lit. b (Vertrag)</td></tr>
   <tr><td>Abbruchgründe (deine Antwort auf „Warum war der Satz vorbei?“, Auswahl aus festen Gründen, freiwillig, kein Freitext)</td><td>Gewichtsvorschlag und Einschätzung, ob ein Satz hart genug war; bei aktiviertem Cloud-Sync gespeichert wie die übrigen Trainingsdaten (siehe unten)</td><td>lit. b (Vertrag)</td></tr>
   <tr><td>Optionale Set-Videos/Fotos</td><td>Standardmäßig nur lokal; bei aktiviertem Cloud-Sync privat in deinem Konto gespeichert</td><td>lit. a (Einwilligung) / lit. b</td></tr>
@@ -211,8 +211,7 @@ Modul 2: Verantwortlicher an Auftragsverarbeiter). TypeSafe sieht in seinem eige
 Addendum (Stand 24.04.2026) ebenfalls Standardvertragsklauseln vor.</p>
 
 <h3>Speicherdauer</h3>
-<p>Bei uns: Übungsnamen, Trainingszahlen, Abbruchgründe und die Antworten der KI werden auf unserem Server
-nicht gespeichert. Der Server protokolliert zu jeder Anfrage nur Dauer, Zahl der Tokens, Kosten und das
+<p>Bei uns: Was die App für eine KI-Anfrage sendet (Übungsnamen, Trainingszahlen, Abbruchgründe) und die Antworten der KI werden auf unserem Server nicht gespeichert. Davon unabhängig liegen deine Trainingsdaten bei Cloud-Sync in Supabase, wie in Abschnitt 3 beschrieben. Der Server protokolliert zu jeder Anfrage nur Dauer, Zahl der Tokens, Kosten und das
 Ergebnis (beantwortet oder Grund der Ablehnung), ohne Inhalt und ohne Nutzerkennung. Den Nachweis deiner Einwilligung
 bewahren wir auf, solange dein Konto besteht, auch nach einem Widerruf, damit wir Einwilligung und Widerruf
 belegen können. Tageszähler, die älter als 30 Tage sind, löscht der Server bei der nächsten Anfrage.
@@ -250,8 +249,7 @@ Google Play angefordert hat, dass du die Einführung abgeschlossen hast, dass du
 beendet hast und dass du frühestens sieben Tage nach deinem ersten Training wieder ein Training beendet hast. Ob der
 Bewertungsdialog tatsächlich erschienen ist und ob du bewertet hast, erfahren wir nicht.</p>
 <p>Gespeichert werden je Ereignis nur: welches der vier Ereignisse es war, die App-Version, die App-Sprache
-und das Datum ohne Uhrzeit. Die Tabelle enthält keine Nutzerkennung, keine Gerätekennung und keine
-IP-Adresse. Die Einträge lassen sich deshalb weder deinem Konto noch deinem Gerät zuordnen. Das gilt auch,
+und das Datum ohne Uhrzeit. Dazu vergibt die Datenbank jedem Eintrag eine laufende Nummer. Die Tabelle enthält keine Nutzerkennung, keine Gerätekennung und keine IP-Adresse. Die Einträge selbst lassen sich deshalb weder deinem Konto noch deinem Gerät zuordnen. Das gilt auch,
 wenn du die App ohne Konto als Gast nutzt; die Zählung läuft in beiden Fällen gleich.</p>
 <p>Zweck: Wir wollen verstehen, ob neue Nutzer die App nach der Installation tatsächlich benutzen und ob der
 Bewertungsdialog angefordert wird.</p>
@@ -268,7 +266,7 @@ nicht gelöscht.</p>
 
 <h2>7. Speicherdauer &amp; Löschung</h2>
 <p>Wir speichern deine Daten, solange dein Konto besteht. Du kannst dein Konto und alle zugehörigen
-Daten jederzeit löschen — in der App (Einstellungen → Konto löschen, mit Passwort-Bestätigung) oder
+Daten jederzeit löschen — in der App (Einstellungen → Daten &amp; Sync → Konto löschen, mit Passwort-Bestätigung) oder
 per Anfrage an die oben genannte E-Mail. Dabei werden Auth-Konto, alle Trainingsdaten (auch die
 Abbruchgründe) und ggf. gespeicherte Set-Videos vollständig entfernt. Nach Löschung werden die Daten
 innerhalb von 30 Tagen entfernt, soweit keine gesetzlichen Aufbewahrungspflichten entgegenstehen. Die
@@ -342,7 +340,7 @@ We do <strong>not share data with third parties for advertising</strong>, and th
 <h2>3. Data we process</h2>
 <table>
   <tr><th>Data</th><th>Purpose</th><th>Legal basis (Art. 6 GDPR)</th></tr>
-  <tr><td>Account email (sign-up/login), optional Google login</td><td>Account, authentication, cloud sync</td><td>(b) contract</td></tr>
+  <tr><td>Account email (sign-up/login)</td><td>Account, authentication, cloud sync</td><td>(b) contract</td></tr>
   <tr><td>Training data (exercises, sets, reps, weight, RIR, programmes, notes)</td><td>Core function: logbook &amp; progression engine, cloud sync</td><td>(b) contract</td></tr>
   <tr><td>Reasons a set ended (your answer to “Why did the set end?”, chosen from fixed reasons, voluntary, no free text)</td><td>Weight suggestion and showing whether a set was hard enough; stored like the rest of your training data if cloud sync is on (see below)</td><td>(b) contract</td></tr>
   <tr><td>Optional set videos/photos</td><td>Local by default; private to your account if cloud sync is on</td><td>(a) consent / (b)</td></tr>
@@ -468,8 +466,7 @@ Agreement, last updated 26.08.2026, Module 2: controller to processor). TypeSafe
 Addendum (last updated 24.04.2026) also provides for standard contractual clauses.</p>
 
 <h3>Retention</h3>
-<p>On our side: exercise names, training numbers, reasons a set ended and the AI's answers are not stored on
-our server. For each request, the server logs only the duration, the number of tokens, the cost and the
+<p>On our side: what the app sends for an AI request (exercise names, training numbers, reasons a set ended) and the AI's answers are not stored on our server. Separately from this, your training data is stored at Supabase if you use cloud sync, as described in section 3. For each request, the server logs only the duration, the number of tokens, the cost and the
 result (answered or reason for rejection), without content and without a user ID. We keep the record of your consent for as long as
 your account exists, including after a withdrawal, so that we can prove both consent and withdrawal. The
 server deletes daily counters older than 30 days with the next request. Deleting your account always
@@ -503,8 +500,7 @@ set.</p>
 dialog, that you have completed the introduction, that you have finished your first workout and that you have finished another workout at least seven days after your first one. We do not learn whether the rating
 dialog actually appeared or whether you left a rating.</p>
 <p>For each event, only the following is stored: which of the four events it was, the app version, the app
-language and the date without the time. The table contains no user ID, no device ID and no IP address. The
-entries therefore cannot be linked to your account or your device. This also applies if you use the app as
+language and the date without the time. The database also gives each entry a sequential number. The table contains no user ID, no device ID and no IP address. The entries themselves therefore cannot be linked to your account or your device. This also applies if you use the app as
 a guest without an account; the count works the same way in both cases.</p>
 <p>Purpose: we want to understand whether new users actually use the app after installing it and whether
 the rating dialog is requested.</p>
@@ -519,7 +515,7 @@ Because the stored entries are not linked to anyone, we cannot find or delete in
 
 <h2>7. Retention &amp; deletion</h2>
 <p>We store your data while your account exists. You can delete your account and all related data at any
-time — in the app (Settings → Delete account, confirmed with your password) or by emailing the address
+time — in the app (Settings → Data &amp; sync → Delete account, confirmed with your password) or by emailing the address
 above. This completely removes your login account, all training data (including the reasons a set ended)
 and any stored set videos. After deletion, the data is removed within 30 days unless legal retention
 obligations apply. The anonymous event count (section 6) is not linked to your account and therefore
@@ -595,7 +591,7 @@ w celach reklamowych</strong>; podczas korzystania z aplikacji nie są wyświetl
 <h2>3. Jakie dane przetwarzamy</h2>
 <table>
   <tr><th>Dane</th><th>Cel</th><th>Podstawa prawna (art. 6 RODO)</th></tr>
-  <tr><td>Adres e-mail konta (rejestracja/logowanie), opcjonalnie logowanie przez Google</td><td>Konto, uwierzytelnianie, synchronizacja w chmurze</td><td>lit. b (umowa)</td></tr>
+  <tr><td>Adres e-mail konta (rejestracja/logowanie)</td><td>Konto, uwierzytelnianie, synchronizacja w chmurze</td><td>lit. b (umowa)</td></tr>
   <tr><td>Dane treningowe (ćwiczenia, serie, powtórzenia, obciążenie, RIR, programy, notatki)</td><td>Funkcja podstawowa: dziennik treningowy i silnik progresji, synchronizacja w chmurze</td><td>lit. b (umowa)</td></tr>
   <tr><td>Powody zakończenia serii (Twoja odpowiedź na pytanie „Dlaczego seria się skończyła?”, wybór spośród stałych powodów, dobrowolnie, bez pola na własny tekst)</td><td>Propozycja obciążenia i ocena, czy seria była wystarczająco ciężka; po włączeniu synchronizacji w chmurze przechowywane tak jak pozostałe dane treningowe (zob. niżej)</td><td>lit. b (umowa)</td></tr>
   <tr><td>Opcjonalne filmy/zdjęcia serii</td><td>Domyślnie tylko lokalnie; po włączeniu synchronizacji w chmurze przechowywane prywatnie na Twoim koncie</td><td>lit. a (zgoda) / lit. b</td></tr>
@@ -732,8 +728,7 @@ moduł drugi: przekazywanie danych między administratorem a podmiotem przetwarz
 umowne we własnym Data Processing Addendum (stan na 24.04.2026).</p>
 
 <h3>Okres przechowywania</h3>
-<p>U nas: nazwy ćwiczeń, dane liczbowe z treningu, powody zakończenia serii i odpowiedzi AI nie są zapisywane
-na naszym serwerze. Dla każdego zapytania serwer zapisuje w logach tylko czas trwania, liczbę tokenów, koszt
+<p>U nas: to, co aplikacja wysyła w zapytaniu do AI (nazwy ćwiczeń, dane liczbowe z treningu, powody zakończenia serii), oraz odpowiedzi AI nie są zapisywane na naszym serwerze. Niezależnie od tego Twoje dane treningowe są przechowywane w Supabase, jeśli korzystasz z synchronizacji w chmurze, jak opisano w sekcji 3. Dla każdego zapytania serwer zapisuje w logach tylko czas trwania, liczbę tokenów, koszt
 i wynik (udzielona odpowiedź lub powód odrzucenia), bez treści i bez identyfikatora użytkownika. Dowód Twojej zgody
 przechowujemy tak długo, jak istnieje Twoje konto, również po wycofaniu zgody, abyśmy mogli wykazać zarówno
 jej udzielenie, jak i wycofanie. Dzienne liczniki starsze niż 30 dni serwer usuwa przy następnym zapytaniu.
@@ -770,8 +765,7 @@ serię, decydujesz Ty.</p>
 oceny w Google Play, ukończenie wprowadzenia, zakończenie pierwszego treningu oraz zakończenie kolejnego treningu co najmniej siedem dni po pierwszym. Nie dowiadujemy się, czy okno oceny rzeczywiście się pojawiło ani czy
 wystawiono ocenę.</p>
 <p>Przy każdym zdarzeniu zapisywane są wyłącznie: informacja, które z czterech zdarzeń wystąpiło, wersja aplikacji, język
-aplikacji i data bez godziny. Tabela nie zawiera identyfikatora użytkownika, identyfikatora urządzenia ani
-adresu IP. Wpisów nie da się więc przypisać ani do Twojego konta, ani do Twojego urządzenia. Dotyczy to
+aplikacji i data bez godziny. Baza danych nadaje ponadto każdemu wpisowi numer porządkowy. Tabela nie zawiera identyfikatora użytkownika, identyfikatora urządzenia ani adresu IP. Samych wpisów nie da się więc przypisać ani do Twojego konta, ani do Twojego urządzenia. Dotyczy to
 również korzystania z aplikacji bez konta, jako gość; zliczanie działa w obu przypadkach tak samo.</p>
 <p>Cel: chcemy zrozumieć, czy nowi użytkownicy rzeczywiście korzystają z aplikacji po instalacji i czy
 wysyłane jest żądanie wyświetlenia okna oceny.</p>
@@ -787,7 +781,7 @@ pojedynczych wpisów (art. 11 RODO). Z tego samego powodu nie są one usuwane wr
 
 <h2>7. Okres przechowywania i usuwanie danych</h2>
 <p>Przechowujemy Twoje dane, dopóki istnieje Twoje konto. Możesz w każdej chwili usunąć swoje konto i wszystkie
-powiązane z nim dane — w aplikacji (Ustawienia → Usuń konto, z potwierdzeniem hasłem) lub wysyłając prośbę
+powiązane z nim dane — w aplikacji (Ustawienia → Dane i synchronizacja → Usuń konto, z potwierdzeniem hasłem) lub wysyłając prośbę
 na podany wyżej adres e-mail. Całkowicie usuwane są wtedy konto uwierzytelniające, wszystkie dane treningowe
 (także powody zakończenia serii) i ewentualnie zapisane filmy serii. Po usunięciu konta dane są trwale
 usuwane w ciągu 30 dni, o ile nie stoją temu na przeszkodzie ustawowe obowiązki przechowywania. Dane z anonimowego zliczania zdarzeń (sekcja 6) nie są powiązane z Twoim kontem i dlatego nie są usuwane. <strong>Ta strona jest
