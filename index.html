@@ -609,15 +609,14 @@ w celach reklamowych</strong>; podczas korzystania z aplikacji nie są wyświetl
   <tr><td>Dane liczbowe z treningu dla jednego ćwiczenia (obciążenie, powtórzenia i zapas powtórzeń z dzisiejszych serii, przerwy, plan, miejsce ćwiczenia w bieżącym treningu, porównanie z wcześniejszymi sesjami, ocena regeneracji bez danych o zakwasach) oraz powody zakończenia serii niezwiązane ze zdrowiem – tylko przy włączonych „Propozycjach podczas treningu” w asystencie AI (beta), po ostatniej zaplanowanej serii</td><td>Wskazówka, czy kolejna seria ma sens (zob. sekcja 5); odbiorcy jak w przypadku asystenta AI (sekcja 4)</td><td>lit. a (zgoda)</td></tr>
   <tr><td>Dowód Twojej zgody na korzystanie z asystenta AI (moment jej udzielenia, wersja tekstu, potwierdzenie minimalnego wieku, ewentualnie moment wycofania)</td><td>Wykazanie udzielenia zgody</td><td>lit. c (obowiązek prawny, art. 7 ust. 1 RODO)</td></tr>
   <tr><td>Dzienny licznik zapytań do AI (data i liczba, bez treści)</td><td>Ograniczenie liczby zapytań dziennie, ochrona przed nadużyciami</td><td>lit. f (prawnie uzasadniony interes)</td></tr>
-  <tr><td>Anonimowe zliczanie zdarzeń (jedno z czterech stałych zdarzeń, wersja aplikacji, język aplikacji, data bez godziny; bez identyfikatora użytkownika i urządzenia), także przy korzystaniu z aplikacji bez konta</td><td>Zrozumienie, czy nowi użytkownicy korzystają z aplikacji po instalacji i czy wysyłane jest żądanie wyświetlenia okna oceny (sekcja 6)</td><td>lit. f (prawnie uzasadniony interes)</td></tr>
+  <tr><td>Anonimowe zliczanie zdarzeń (jedno z czterech stałych zdarzeń, wersja aplikacji, język aplikacji, data bez godziny; bez identyfikatora użytkownika ani urządzenia), także przy korzystaniu z aplikacji bez konta</td><td>Zrozumienie, czy nowi użytkownicy korzystają z aplikacji po instalacji i czy wysyłane jest żądanie wyświetlenia okna oceny (sekcja 6)</td><td>lit. f (prawnie uzasadniony interes)</td></tr>
 </table>
 
 <h3 id="abbruchgruende-pl">Powody zakończenia serii</h3>
-<p>Po serii, w której nie został prawie żaden zapas powtórzeń, aplikacja pyta: „Dlaczego seria się
+<p>Po serii, po której prawie nie zostało zapasu powtórzeń, aplikacja pyta: „Dlaczego seria się
 skończyła?” Możesz zaznaczyć jeden lub kilka stałych powodów, na przykład „Posypała się technika”,
 „Najpierw puścił chwyt/przedramię”, „Cel osiągnięty”, „Brak tchu”, „Skurcz”, „Ból / tweak” lub „Problem
-ze sprzętem”. Możesz też pominąć to pytanie. Nie ma pola na własny tekst. W trybie dla początkujących
-aplikacja nie zadaje tego pytania.</p>
+ze sprzętem”. Możesz też pominąć to pytanie. Nie ma pola na własny tekst. W trybie początkującego aplikacja nie zadaje tego pytania.</p>
 <p>Odpowiedź jest zapisywana przy danej serii i wyświetlana w dzienniku treningowym. Aplikacja wykorzystuje
 ją do propozycji obciążenia: serie oznaczone jako „Skurcz” lub „Problem ze sprzętem” nie są przy tym
 brane pod uwagę. Odpowiedź pokazuje też, czy seria była wystarczająco ciężka. Nie zmienia wpisanego przez
@@ -670,20 +669,18 @@ jednego treningu AI jest pytana o dane ćwiczenie najwyżej raz.</p>
 
 <h3>Jakie dane są wysyłane</h3>
 <p>Przy tworzeniu ćwiczenia do AI trafia wyłącznie wpisana przez Ciebie nazwa ćwiczenia.</p>
-<p>W przypadku „Propozycji podczas treningu” do AI trafiają wyłącznie dane liczbowe z treningu i stałe
-wartości, które aplikacja wcześniej oblicza. Wysyłane są co najwyżej:</p>
+<p>W przypadku „Propozycji podczas treningu” do AI trafiają wyłącznie dane liczbowe z treningu i wartości z ustalonych list (kategorie), które aplikacja wcześniej wyznacza. Wysyłane są co najwyżej:</p>
 <ul>
   <li>dla dzisiejszych serii tego jednego ćwiczenia (najwyżej dziesięciu): obciążenie, powtórzenia, zapas
     powtórzeń (RIR), informacja, czy wartość RIR została wpisana przez Ciebie, czy przyjęta z propozycji,
     przerwa przed serią oraz powody zakończenia serii niezwiązane ze zdrowiem (zob. niżej);</li>
   <li>plan: planowana liczba serii, docelowy zakres powtórzeń, docelowy zapas powtórzeń i tryb treningowy
     ćwiczenia;</li>
-  <li>o ćwiczeniu: czy jest to ćwiczenie wielostawowe, czy izolowane, i który główny mięsień jest trenowany,
-    oba jako stała kategoria;</li>
+  <li>o ćwiczeniu: czy jest to ćwiczenie wielostawowe, czy izolowane, i który główny mięsień jest trenowany – w obu przypadkach jako ustalona kategoria;</li>
   <li>o bieżącym treningu: miejsce ćwiczenia w kolejności, liczba ćwiczeń w treningu, liczba zapisanych
     dotąd serii i liczba minut od rozpoczęcia;</li>
   <li>porównanie z wcześniejszymi sesjami tego ćwiczenia: wszystkie serie z ostatniej sesji, najlepsza seria
-    z maksymalnie pięciu wcześniejszych sesji wraz z liczbą dni, jaka od nich minęła, spadek liczby
+    z maksymalnie pięciu wcześniejszych sesji wraz z liczbą dni, które od nich upłynęły, spadek liczby
     powtórzeń od pierwszej do ostatniej serii oraz wynik silnika progresji na następny raz (zwiększenie do
     określonego obciążenia lub utrzymanie);</li>
   <li>ustawiony przez Ciebie poziom propozycji (zachowawczo, umiarkowanie lub agresywnie) oraz trzystopniowa
@@ -692,8 +689,7 @@ wartości, które aplikacja wcześniej oblicza. Wysyłane są co najwyżej:</p>
 <p>Ocenę regeneracji aplikacja oblicza wyłącznie na podstawie czasu od ostatniego obciążenia mięśnia
 i liczby serii z ostatnich siedmiu dni, bez danych o zakwasach. Nazwa ćwiczenia nie jest przy tym
 wysyłana. Jedynym celem jest wskazówka, czy kolejna seria ma sens.</p>
-<p>Twoje odpowiedzi na pytanie „Dlaczego seria się skończyła?” (sekcja 3) są dołączane tylko wtedy, gdy
-zgoda została udzielona na aktualną wersję tekstu zgody z 28.10.2026; nasz serwer sprawdza to przed
+<p>Twoje odpowiedzi na pytanie „Dlaczego seria się skończyła?” (sekcja 3) są dołączane tylko wtedy, gdy Twoja zgoda obejmuje aktualną wersję tekstu zgody z 28.10.2026; nasz serwer sprawdza to przed
 każdym zapytaniem. Powody „Ból / tweak”, „Skurcz” i „Brak tchu” nigdy nie są wysyłane do AI, ponieważ
 mogą zdradzać informacje o Twoim zdrowiu.</p>
 <p>W żadnym przypadku nie są wysyłane: Twój adres e-mail, Twój identyfikator użytkownika, data ani godzina
@@ -723,8 +719,8 @@ Twoim koncie).</p>
 
 <h3>Podstawa prawna i wycofanie zgody</h3>
 <p>Podstawą prawną jest Twoja zgoda (art. 6 ust. 1 lit. a RODO). Udzielasz jej w aplikacji, zanim asystent
-AI po raz pierwszy cokolwiek wyśle. Jeśli tekst zgody się zmieni, aplikacja zapyta ponownie. Możesz ją w każdej chwili wycofać,
-wyłączając przełącznik w ustawieniach. Wycofanie zgody działa ze skutkiem na przyszłość: od tego momentu aplikacja nie
+AI po raz pierwszy cokolwiek wyśle. Jeśli tekst zgody się zmieni, aplikacja ponownie poprosi o zgodę. Zgodę możesz w każdej chwili wycofać,
+wyłączając przełącznik w ustawieniach. Wycofanie zgody wywołuje skutki na przyszłość: od tego momentu aplikacja nie
 wysyła nazw ćwiczeń, danych liczbowych z treningu ani powodów zakończenia serii, a nasz serwer odrzuca zapytania. „Propozycje
 podczas treningu” możesz też wyłączyć osobno. Zgodę możesz wyrazić, jeśli masz co najmniej 16 lat;
 potwierdzasz to przy włączaniu funkcji.</p>
@@ -739,7 +735,7 @@ umowne we własnym Data Processing Addendum (stan na 24.04.2026).</p>
 
 <h3>Okres przechowywania</h3>
 <p>U nas: nazwy ćwiczeń, dane liczbowe z treningu, powody zakończenia serii i odpowiedzi AI nie są zapisywane
-na naszym serwerze. Do każdego zapytania serwer zapisuje w logach tylko czas trwania, liczbę tokenów, koszt
+na naszym serwerze. Dla każdego zapytania serwer zapisuje w logach tylko czas trwania, liczbę tokenów, koszt
 i wynik (udzielona odpowiedź lub powód odrzucenia), bez treści i bez identyfikatora użytkownika. Dowód Twojej zgody
 przechowujemy tak długo, jak istnieje Twoje konto, również po wycofaniu zgody, abyśmy mogli wykazać zarówno
 jej udzielenie, jak i wycofanie. Dzienne liczniki starsze niż 30 dni serwer usuwa przy następnym zapytaniu.
@@ -771,12 +767,12 @@ i przerwy nadal proponuje silnik oparty na regułach, a nie AI. Wskazówka w ram
 treningu” jest oznaczona jako „Propozycja AI” i niczego nie zmienia samoczynnie; o tym, czy zrobisz kolejną
 serię, decydujesz Ty.</p>
 
-<h2 id="messung-pl">6. Anonimowe zliczanie korzystania z aplikacji</h2>
-<p>Aplikacja zgłasza do naszej bazy danych w Supabase cztery zdarzenia: wysłanie żądania wyświetlenia okna
+<h2 id="messung-pl">6. Anonimowe zliczanie zdarzeń w aplikacji</h2>
+<p>Aplikacja przesyła do naszej bazy danych w Supabase informację o czterech zdarzeniach: wysłanie żądania wyświetlenia okna
 oceny w Google Play, ukończenie wprowadzenia, zakończenie pierwszego treningu oraz zakończenie treningu
 w drugim tygodniu po instalacji. Nie dowiadujemy się, czy okno oceny rzeczywiście się pojawiło ani czy
 wystawiono ocenę.</p>
-<p>Przy każdym zdarzeniu zapisywane są wyłącznie: które z czterech zdarzeń wystąpiło, wersja aplikacji, język
+<p>Przy każdym zdarzeniu zapisywane są wyłącznie: informacja, które z czterech zdarzeń wystąpiło, wersja aplikacji, język
 aplikacji i data bez godziny. Tabela nie zawiera identyfikatora użytkownika, identyfikatora urządzenia ani
 adresu IP. Wpisów nie da się więc przypisać ani do Twojego konta, ani do Twojego urządzenia. Dotyczy to
 również korzystania z aplikacji bez konta, jako gość; zliczanie działa w obu przypadkach tak samo.</p>
@@ -798,8 +794,7 @@ pojedynczych wpisów (art. 11 RODO). Z tego samego powodu nie są one usuwane wr
 powiązane z nim dane — w aplikacji (Ustawienia → Usuń konto, z potwierdzeniem hasłem) lub wysyłając prośbę
 na podany wyżej adres e-mail. Całkowicie usuwane są wtedy konto uwierzytelniające, wszystkie dane treningowe
 (także powody zakończenia serii) i ewentualnie zapisane filmy serii. Po usunięciu konta dane są trwale
-usuwane w ciągu 30 dni, o ile nie stoją temu na przeszkodzie ustawowe obowiązki przechowywania. Anonimowe
-zliczanie zdarzeń (sekcja 6) nie jest powiązane z Twoim kontem i dlatego pozostaje. <strong>Ta strona jest
+usuwane w ciągu 30 dni, o ile nie stoją temu na przeszkodzie ustawowe obowiązki przechowywania. Dane z anonimowego zliczania zdarzeń (sekcja 6) nie są powiązane z Twoim kontem i dlatego nie są usuwane. <strong>Ta strona jest
 jednocześnie punktem kontaktowym dla wniosków o usunięcie danych.</strong></p>
 
 <h2>8. Twoje prawa</h2>
